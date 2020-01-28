@@ -1,4 +1,4 @@
-<?php
+`<?php
 /**
  * Al密码重置工具
  * @copyright (c) Emlog All Rights Reserved
@@ -89,4 +89,4 @@ if($act == 'chpwd'){
 	$result .= "<p style=\"text-align:right;\"><a href=\"./\">访问首页</a> | <a href=\"./admin/\">登录后台</a></p>";
 	emMsg($result, 'none');
 }
-?>
+?>`
